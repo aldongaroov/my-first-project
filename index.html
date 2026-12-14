@@ -1,11 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="kk">
 <head>
-    <meta charset="UTF-8">
-    <title>Менің алғашқы сайтым</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c8ed68">
+  <meta name="description" content="AKSESSUARI ELMIRA — Қандыағаштағы телефон, ноутбук, косметика, ойыншықтар және сыйлық аксессуарлары. Бөлшек және көтерме сауда.">
+  <title>AKSESSUARI ELMIRA — Барлық аксессуарлар бір жерде</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <h1>Сәлем, GitHub!</h1>
-    <p>Мен өзімнің алғашқы сайтымды жасап жатырмын.</p>
+  <div class="announcement">ҚАНДЫАҒАШ • БӨЛШЕК ЖӘНЕ КӨТЕРМЕ САУДА <span>✦</span> КӨП АЛЫМҒА АРНАЙЫ БАҒА</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="AKSESSUARI ELMIRA басты бет">
+      <span class="brand-mark">AE</span><span class="brand-name">AKSESSUARI <b>ELMIRA</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Мәзірді ашу" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+      <a href="#wholesale" data-i18n="navWholesale">Көтерме сауда</a>
+      <a href="#about" data-i18n="navAbout">Біз туралы</a>
+      <a href="#contacts" data-i18n="navContacts">Байланыс</a>
+    </nav>
+    <div class="header-actions">
+      <select id="language" aria-label="Тілді таңдау"><option value="kk">ҚАЗ</option><option value="ru">РУС</option></select>
+      <a class="button button-dark button-small" href="#contacts"><span>WhatsApp</span><span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">ҚАНДЫАҒАШТАҒЫ АКСЕССУАРЛАР ДҮКЕНІ</span></div>
+        <h1 data-i18n="heroTitle">Керектінің<br>бәрі <em>бір жерде.</em></h1>
+        <p class="hero-text" data-i18n="heroText">Телефон аксессуарларынан бастап, сыйлықтар мен күнделікті қажетті заттарға дейін. Өзіңізге ұнағанын таңдаңыз!</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#catalog" data-i18n="heroCta">Каталогты көру <span>↘</span></a>
+          <button class="button button-outline" data-open-wa data-message="Сәлеметсіз бе! Каталог бойынша ақпарат алғым келеді." data-i18n="heroWhats">WhatsApp арқылы жазу ↗</button>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><i>AE</i><i>♡</i><i>✦</i></div><div><strong data-i18n="heroProof">Күнделікті қажет дүниелер</strong><small data-i18n="heroProofSub">Бір дүкеннен табыңыз</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-main"><img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=1100&q=85" alt="Әртүрлі аксессуарлар"></div>
+        <div class="hero-sticker"><span>AKSESSUARI</span><strong>ELMIRA</strong><small>QANDAGHASH • 45</small></div>
+        <div class="hero-note"><b>✦</b><span data-i18n="heroNote">Сыйлыққа да,<br>өзіңізге де!</span></div>
+        <div class="hero-orbit"></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span class="line"></span><span data-i18n="scroll">ТӨМЕН ЖЫЛЖЫТЫҢЫЗ</span><span>↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Дүкен артықшылықтары"><div>ACCESSORIES <b>✳</b> BEAUTY <b>✳</b> GADGETS <b>✳</b> GIFTS <b>✳</b> TOYS <b>✳</b> AKSESSUARI ELMIRA <b>✳</b> ACCESSORIES <b>✳</b> BEAUTY <b>✳</b></div></section>
+
+    <section class="section-wrap catalog-section" id="catalog">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="catalogEyebrow">ӨЗІҢІЗГЕ ҚАЖЕТТІНІ ТАБЫҢЫЗ</span></div><h2 data-i18n="catalogTitle">Біздің <em>каталог</em></h2></div>
+        <p data-i18n="catalogText">Күнделікті қолданатын заттар, пайдалы ұсақ-түйек және жақындарыңызға арналған сыйлықтар.</p>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="all" data-i18n="all">Барлығы</button>
+        <button class="filter" data-filter="tech" data-i18n="tech">Электроника</button>
+        <button class="filter" data-filter="beauty" data-i18n="beauty">Beauty</button>
+        <button class="filter" data-filter="kids" data-i18n="kids">Балаларға</button>
+        <button class="filter" data-filter="gifts" data-i18n="gifts">Сыйлықтар</button>
+        <button class="filter" data-filter="style" data-i18n="style">Стиль</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="tech"><div class="product-photo"><img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=700&q=80" alt="Телефон аксессуарлары"><span class="product-tag">01 / TECH</span></div><div class="product-info"><div><h3 data-i18n="p1">Телефон аксессуарлары</h3><p data-i18n="p1d">Қаптар, кабельдер, қорғаныштар</p></div><button class="round-arrow" data-product="Телефон аксессуарлары">↗</button></div></article>
+        <article class="product-card" data-category="tech"><div class="product-photo"><img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?auto=format&fit=crop&w=700&q=80" alt="Ноутбук аксессуарлары"><span class="product-tag">02 / TECH</span></div><div class="product-info"><div><h3 data-i18n="p2">Ноутбук аксессуарлары</h3><p data-i18n="p2d">Жұмысқа және оқуға қажет</p></div><button class="round-arrow" data-product="Ноутбук аксессуарлары">↗</button></div></article>
+        <article class="product-card" data-category="tech"><div class="product-photo"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=80" alt="Құлаққаптар"><span class="product-tag">03 / TECH</span></div><div class="product-info"><div><h3 data-i18n="p3">Құлаққаптар және гаджеттер</h3><p data-i18n="p3d">Музыка, дыбыс және ыңғайлылық</p></div><button class="round-arrow" data-product="Құлаққаптар және гаджеттер">↗</button></div></article>
+        <article class="product-card" data-category="beauty"><div class="product-photo"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="Косметика және beauty наборлар"><span class="product-tag">04 / BEAUTY</span></div><div class="product-info"><div><h3 data-i18n="p4">Косметика & beauty</h3><p data-i18n="p4d">Күтім заттары мен әдемі наборлар</p></div><button class="round-arrow" data-product="Косметика және beauty наборлар">↗</button></div></article>
+        <article class="product-card" data-category="kids"><div class="product-photo"><img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=700&q=80" alt="Балалар ойыншықтары"><span class="product-tag">05 / KIDS</span></div><div class="product-info"><div><h3 data-i18n="p5">Балалар ойыншықтары</h3><p data-i18n="p5d">Кішкентайларға қуаныш сыйлаңыз</p></div><button class="round-arrow" data-product="Балалар ойыншықтары">↗</button></div></article>
+        <article class="product-card" data-category="gifts"><div class="product-photo"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="Сыйлықтар мен қаптамалар"><span class="product-tag">06 / GIFTS</span></div><div class="product-info"><div><h3 data-i18n="p6">Сыйлықтар & тойбастар</h3><p data-i18n="p6d">Мерекеге арналған әдемі заттар</p></div><button class="round-arrow" data-product="Сыйлықтар және тойбастар">↗</button></div></article>
+        <article class="product-card" data-category="style"><div class="product-photo"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80" alt="Әйелдер сөмкелері"><span class="product-tag">07 / STYLE</span></div><div class="product-info"><div><h3 data-i18n="p7">Әйелдер сөмкелері</h3><p data-i18n="p7d">Күнделікті стильге арналған</p></div><button class="round-arrow" data-product="Әйелдер сөмкелері">↗</button></div></article>
+        <article class="product-card" data-category="style"><div class="product-photo"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80" alt="Жұмсақ ойыншықтар"><span class="product-tag">08 / STYLE</span></div><div class="product-info"><div><h3 data-i18n="p8">Жұмсақ ойыншықтар</h3><p data-i18n="p8d">Сыйлыққа арналған сүйкімді заттар</p></div><button class="round-arrow" data-product="Жұмсақ ойыншықтар">↗</button></div></article>
+      </div>
+      <div class="catalog-foot"><span data-i18n="catalogFoot">Іздеген тауарыңызды таппадыңыз ба?</span><button class="text-link" data-open-wa data-message="Сәлеметсіз бе! Басқа тауарлар ассортименті туралы білгім келеді." data-i18n="askAll">Барлық ассортиментті сұрау ↗</button></div>
+    </section>
+
+    <section class="wholesale-section" id="wholesale">
+      <div class="section-wrap wholesale-inner">
+        <div class="wholesale-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-i18n="wholesaleEyebrow">САТЫП АЛУДЫҢ ТИІМДІ ЖОЛЫ</span></div><h2 data-i18n="wholesaleTitle">Көбірек ал.<br><em>Тиімдірек төле.</em></h2><p data-i18n="wholesaleText">Өзіңізге бөлшек сатып алыңыз немесе бизнесіңізге көтерме тапсырыс беріңіз. Көлемге қарай жеке ұсыныс жасаймыз.</p><button class="button button-lime" data-open-wa data-message="Сәлеметсіз бе! Көтерме сауда және көп көлемге арналған жеңілдіктер туралы ақпарат беріңізші." data-i18n="wholesaleCta">Көтерме бағаны білу ↗</button></div>
+        <div class="wholesale-cards"><div class="trade-card"><span>01</span><div class="trade-icon">◉</div><h3 data-i18n="retailTitle">Бөлшек сауда</h3><p data-i18n="retailText">Өзіңізге немесе жақындарыңызға қажетті затты таңдаңыз.</p><b data-i18n="retailBadge">БІР ДАНАДАН САТЫП АЛУ</b></div><div class="trade-card trade-card-lime"><span>02</span><div class="trade-icon">✳</div><h3 data-i18n="bulkTitle">Көтерме сауда</h3><p data-i18n="bulkText">Көп көлемде алатын клиенттерге арнайы баға мен жеңілдік.</p><b data-i18n="bulkBadge">КӨЛЕМГЕ ҚАРАЙ ЖЕҢІЛДІК</b></div></div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1100&q=85" alt="Дүкендегі тауарлар"><div class="about-stamp">AKSESSUARI<br><b>ELMIRA</b><br><small>QANDAGHASH</small></div></div>
+      <div class="about-copy"><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="aboutEyebrow">БІЗ ТУРАЛЫ</span></div><h2 data-i18n="aboutTitle">Күнделікті қажет<br><em>дүниелер — жақын жерде.</em></h2><p data-i18n="aboutText">AKSESSUARI ELMIRA дүкенінде электроника мен телефон аксессуарларынан бастап, косметика, балалар тауарлары және сыйлықтарға дейін түрлі ассортимент ұсынылады.</p><div class="benefit-list"><div><span>✦</span><p><b data-i18n="benefit1">Кең ассортимент</b><small data-i18n="benefit1d">Әртүрлі қажеттілікке арналған тауарлар</small></p></div><div><span>✦</span><p><b data-i18n="benefit2">Бөлшек және көтерме</b><small data-i18n="benefit2d">Сатып алу форматын өзіңіз таңдаңыз</small></p></div><div><span>✦</span><p><b data-i18n="benefit3">Тиімді ұсыныстар</b><small data-i18n="benefit3d">Көп көлемге жеке жеңілдіктер</small></p></div></div></div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div class="section-wrap contact-inner">
+        <div class="contact-heading"><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="contactEyebrow">БІЗБЕН БАЙЛАНЫСЫҢЫЗ</span></div><h2 data-i18n="contactTitle">Сұрағыңыз бар ма?<br><em>Біз осындамыз.</em></h2><p data-i18n="contactText">Тауар, баға немесе көтерме тапсырыс бойынша менеджерлерімізге жазыңыз.</p></div>
+        <div class="contact-content">
+          <div class="manager-list">
+            <a class="manager" href="https://wa.me/77716084333?text=Сәлеметсіз%20бе!%20AKSESSUARI%20ELMIRA%20сайты%20арқылы%20жазып%20отырмын." target="_blank" rel="noopener"><span class="manager-icon">E</span><span><small>WHATSAPP MANAGER 01</small><b>Эльмира</b><em>+7 771 608 43 33</em></span><i>↗</i></a>
+            <a class="manager" href="https://wa.me/77767804423?text=Сәлеметсіз%20бе!%20AKSESSUARI%20ELMIRA%20сайты%20арқылы%20жазып%20отырмын." target="_blank" rel="noopener"><span class="manager-icon">A</span><span><small>WHATSAPP MANAGER 02</small><b>Айғанша</b><em>+7 776 780 44 23</em></span><i>↗</i></a>
+            <a class="manager" href="https://wa.me/77057694545?text=Сәлеметсіз%20бе!%20AKSESSUARI%20ELMIRA%20сайты%20арқылы%20жазып%20отырмын." target="_blank" rel="noopener"><span class="manager-icon">G</span><span><small>WHATSAPP MANAGER 03</small><b>Гулсая</b><em>+7 705 769 45 45</em></span><i>↗</i></a>
+          </div>
+          <div class="address-card"><div class="address-top"><span class="pin">⌖</span><small data-i18n="ourAddress">БІЗДІҢ МЕКЕНЖАЙ</small></div><h3>Қандыағаш қаласы</h3><p>Микрорайон Жастық, 16В</p><div class="address-meta"><span>◷ &nbsp;09:00–18:00</span><span>◉ &nbsp;Күнделікті</span></div><a class="button button-dark map-button" href="https://2gis.kz/search/Қандыағаш%20Микрорайон%20Жастық%2016В" target="_blank" rel="noopener" data-i18n="mapCta">2GIS картасынан көру ↗</a></div>
+        </div>
+        <div class="social-row"><span data-i18n="followUs">БІЗДІ ӘЛЕУМЕТТІК ЖЕЛІДЕН ҚАРАҢЫЗ</span><a href="https://www.instagram.com/aksessuar_ilmira_45?knvt=MXF0eTIxM2owMHc0MQ==" target="_blank" rel="noopener">INSTAGRAM ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">AE</span><span class="brand-name">AKSESSUARI <b>ELMIRA</b></span></a><p data-i18n="footerText">Күнделікті қажет аксессуарлар — бір жерде.</p><span>© <span id="year"></span> AKSESSUARI ELMIRA</span></div></footer>
+
+  <div class="wa-float-wrap"><button class="wa-float" id="waFloat" aria-label="WhatsApp менеджерін таңдау"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.6 12.6 0 0 0 5.2 22.3L3.5 28.5l6.4-1.7A12.6 12.6 0 1 0 16 3.2Zm0 22.8a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.8 1 1-3.7-.3-.4A10.2 10.2 0 1 1 16 26Zm5.6-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.3 8.3 0 0 1-2.5-1.5 9.3 9.3 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a12.7 12.7 0 0 0 4.9 4.3c.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4-.2-.2-.5-.4Z"/></svg></button>
+    <div class="wa-popover" id="waPopover"><b data-i18n="chooseManager">Менеджерді таңдаңыз</b><a href="https://wa.me/77716084333" target="_blank" rel="noopener">Эльмира <span>↗</span></a><a href="https://wa.me/77767804423" target="_blank" rel="noopener">Айғанша <span>↗</span></a><a href="https://wa.me/77057694545" target="_blank" rel="noopener">Гулсая <span>↗</span></a></div>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>

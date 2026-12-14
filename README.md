@@ -1,14 +1,20 @@
-# My First Project
+# AKSESSUARI ELMIRA
 
-Сәлем! Бұл менің GitHub-тағы алғашқы жобам.
+Responsive landing page for AKSESSUARI ELMIRA, Qandyagash.
 
-## About
-Мен GitHub пен бағдарламалауды нөлден үйреніп жүрмін.
+## Files
+- `index.html` — page structure and content
+- `styles.css` — responsive design
+- `script.js` — category filters, WhatsApp routing, mobile menu and language switch
+- `favicon.svg` — brand favicon
 
-## My Goals
-- GitHub үйрену
-- AI арқылы сайт жасау
-- Өзімнің алғашқы қосымшамды жасау
+## Run locally
+Open `index.html` in a browser.
 
-## Author
-Beginner Developer
+## Publish with GitHub Pages
+1. Push the project files to the `main` branch.
+2. Open repository Settings → Pages.
+3. Under Build and deployment, choose Deploy from a branch.
+4. Select `main` and `/ (root)`, then Save.
+
+Product imagery is loaded from Unsplash and requires an internet connection. Confirm the exact store pin in 2GIS before advertising directions.
