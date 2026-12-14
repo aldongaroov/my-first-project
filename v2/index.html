@@ -25,7 +25,8 @@
   <!-- Жоғарғы жолақ -->
   <div class="topbar">
     <div class="container topbar__row">
-      <span><span data-icon="truck"></span><span data-i18n="top.1">Тауарлар Қытай фабрикаларынан тікелей</span></span>
+      <span class="hide-sm"><span data-icon="truck"></span><span data-i18n="top.1">Тауарлар Қытай фабрикаларынан тікелей</span></span>
+      <span><span data-icon="card"></span><span data-i18n="top.pay">Kaspi Red · Kaspi бөліп төлеу · Halyk</span></span>
       <span class="hide-sm"><span data-icon="percent"></span><span data-i18n="top.2">Көп көлемге арнайы жеңілдік</span></span>
       <span><span data-icon="clock"></span><span data-i18n="top.3">Күн сайын 09:00–18:00</span></span>
     </div>
@@ -42,6 +43,7 @@
       <nav class="nav" id="nav" aria-label="Мәзір">
         <a href="#top" data-i18n="nav.home">Басты бет</a>
         <a href="#catalog" data-i18n="nav.catalog">Каталог</a>
+        <a href="#payment" data-i18n="nav.pay">Төлем</a>
         <a href="#wholesale" data-i18n="nav.wholesale">Көтерме сауда</a>
         <a href="#about" data-i18n="nav.about">Біз туралы</a>
         <a href="#contacts" data-i18n="nav.contacts">Байланыс</a>
@@ -76,6 +78,7 @@
             <li><span data-icon="grid"></span><span><b>18</b> <span data-i18n="trust.1">тауар санаты</span></span></li>
             <li><span data-icon="whatsapp"></span><span><b>3</b> <span data-i18n="trust.2">WhatsApp менеджер</span></span></li>
             <li><span data-icon="store"></span><span data-i18n="trust.3">Қандыағашта нақты дүкен</span></li>
+            <li><span data-icon="card"></span><span data-i18n="trust.4">Kaspi Red, бөліп төлеу, Halyk</span></li>
           </ul>
         </div>
         <div class="mosaic" id="mosaic" aria-label="Танымал санаттар"></div>
@@ -120,6 +123,26 @@
           <li><span class="steps__n">2</span><span data-icon="whatsapp"></span><h3 data-i18n="how.2t">Менеджерге жазыңыз</h3><p data-i18n="how.2d">Хабарлама WhatsApp-та дайын болып ашылады. Менеджер суреті мен бағасын жібереді.</p></li>
           <li><span class="steps__n">3</span><span data-icon="store"></span><h3 data-i18n="how.3t">Тауарды алыңыз</h3><p data-i18n="how.3d">Дүкенге келіп алыңыз немесе алу тәсілін менеджермен келісіңіз.</p></li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ТӨЛЕМ -->
+    <section class="section section--pay" id="payment">
+      <div class="container">
+        <div class="pay">
+          <div class="pay__copy">
+            <p class="kicker" data-i18n="pay.kicker">Төлем тәсілдері</p>
+            <h2 data-i18n="pay.title">Қалай ыңғайлы — солай төлеңіз</h2>
+            <p class="section__sub" data-i18n="pay.sub">Kaspi Red, Kaspi бөліп төлеу және Halyk арқылы төлеуге болады. Төлем шарттарын менеджерден нақтылаңыз.</p>
+            <button type="button" class="btn btn--wa" data-open-picker><span data-icon="whatsapp"></span><span data-i18n="pay.cta">Төлем туралы сұрау</span></button>
+          </div>
+          <ul class="pay__list">
+            <li class="pm pm--kaspi"><span class="pm__mark">K</span><span><b>Kaspi Red</b><small data-i18n="pay.red">Kaspi Red арқылы төлеу</small></span></li>
+            <li class="pm pm--kaspi"><span class="pm__mark">K</span><span><b data-i18n="pay.inst.t">Kaspi бөліп төлеу</b><small data-i18n="pay.inst">Сатып алуды бөліп төлеуге болады</small></span></li>
+            <li class="pm pm--kaspi"><span class="pm__mark">K</span><span><b>Kaspi QR</b><small data-i18n="pay.qr">Дүкенде QR арқылы жылдам төлем</small></span></li>
+            <li class="pm pm--halyk"><span class="pm__mark">H</span><span><b>Halyk</b><small data-i18n="pay.halyk">Halyk QR арқылы төлеу</small></span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -234,6 +257,7 @@
         <ul class="footer__list">
           <li data-i18n="ct.addrv">Қандыағаш қаласы, Жастық шағын ауданы, 16В</li>
           <li><span data-i18n="ct.hours">Жұмыс уақыты</span>: 09:00–18:00</li>
+          <li><span data-i18n="ft.pay">Төлем</span>: Kaspi Red, Kaspi QR, <span data-i18n="ft.inst">бөліп төлеу</span>, Halyk</li>
         </ul>
         <a class="btn btn--lime btn--sm" href="#" data-2gis target="_blank" rel="noopener"><span data-icon="pin"></span><span data-i18n="cta.2gis">2GIS-те ашу</span></a>
       </div>
@@ -266,6 +290,7 @@
           <h3 id="pTitle"></h3>
           <p id="pDesc" class="product__desc"></p>
           <p class="product__price"><span data-icon="whatsapp"></span><span data-i18n="p.price">Бағасын менеджерден біліңіз — суретімен жібереді</span></p>
+          <p class="product__pay"><span data-icon="card"></span><span data-i18n="p.pay">Төлем: Kaspi Red, Kaspi бөліп төлеу, Halyk</span></p>
           <div class="picker" id="pList"></div>
         </div>
       </div>

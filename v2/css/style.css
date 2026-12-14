@@ -182,6 +182,20 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
 .steps h3 { position: relative; font-size: 22px; margin-bottom: 8px; }
 .steps p { position: relative; color: var(--muted); }
 
+/* ---------- Төлем ---------- */
+.section--pay { padding-bottom: 0; }
+.pay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; padding: 48px; border-radius: 36px; background: var(--ink); color: #fff; }
+.pay .kicker, .pay .section__sub { color: rgba(255,255,255,.65); }
+.pay .btn { margin-top: 26px; }
+.pay__list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pm { display: flex; align-items: center; gap: 14px; padding: 18px; border-radius: 20px; background: #232323; border: 1px solid rgba(255,255,255,.08); }
+.pm b { display: block; font-size: 17px; }
+.pm small { display: block; font-size: 13px; color: rgba(255,255,255,.6); line-height: 1.35; margin-top: 2px; }
+.pm__mark { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-weight: 900; font-size: 22px; color: #fff; flex: none; }
+.pm--kaspi .pm__mark { background: #F14635; }
+.pm--halyk .pm__mark { background: #00805F; }
+.product__pay { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+
 /* ---------- Көтерме ---------- */
 .ws { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); border-radius: 36px; overflow: hidden; background: var(--lime); }
 .ws__copy { padding: 56px; }
@@ -314,7 +328,7 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
   .mosaic { height: 460px; }
   .ws { grid-template-columns: 1fr; }
   .ws__photo { min-height: 260px; order: -1; }
-  .managers, .about, .contacts, .steps { grid-template-columns: 1fr; }
+  .managers, .about, .contacts, .steps, .pay { grid-template-columns: 1fr; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
   .section { padding: 76px 0; }
   .head-row { flex-direction: column; align-items: stretch; }
@@ -353,6 +367,9 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
   .ws { border-radius: 26px; }
   .ws__copy { padding: 28px 20px; }
   .plans { grid-template-columns: 1fr; }
+  .pay { padding: 28px 20px; border-radius: 26px; gap: 26px; }
+  .pay__list { grid-template-columns: 1fr; }
+  .pay .btn { width: 100%; }
   .plan .btn { width: 100%; }
   .perks { grid-template-columns: 1fr; }
   .perks li { flex-direction: row; align-items: center; }
