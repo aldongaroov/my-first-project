@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <circle cx="540" cy="540" r="540" fill="#C5E76A"/>
+  <circle cx="540" cy="540" r="470" fill="none" stroke="#171717" stroke-opacity=".12" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round"/>
+  <g transform="translate(540 330)">
+    <rect x="-95" y="-165" width="190" height="330" rx="44" fill="#171717"/>
+    <rect x="-30" y="-138" width="60" height="16" rx="8" fill="#C5E76A"/>
+    <path d="M-48 -50h96M-48 0h70M-48 50h96" stroke="#C5E76A" stroke-width="26" stroke-linecap="round"/>
+    <path d="M150 -150c5 34 20 49 54 54-34 5-49 20-54 54-5-34-20-49-54-54 34-5 49-20 54-54z" fill="#171717"/>
+  </g>
+  <text x="540" y="640" text-anchor="middle" font-family="Inter, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="58" letter-spacing="17" fill="#171717">AKSESSUARI</text>
+  <text x="540" y="790" text-anchor="middle" font-family="Inter, 'Arial Black', Arial, sans-serif" font-weight="900" font-size="168" letter-spacing="-4" fill="#171717">ELMIRA</text>
+  <rect x="375" y="836" width="330" height="60" rx="30" fill="#171717"/>
+  <text x="540" y="878" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="4" fill="#C5E76A">ҚАНДЫАҒАШ</text>
+</svg>

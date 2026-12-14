@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AKSESSUARI ELMIRA — Қандыағаштағы аксессуарлар дүкені | Бөлшек және көтерме</title>
+  <meta name="claude:search" content="Shop website for an accessories store in Kandyagash in lime green, black and white. Visitors browse a photo catalog of 18 categories, search and filter it, and send a ready WhatsApp message to one of three managers. Includes retail and wholesale offers, ordering steps, contacts with 2GIS and a Kazakh/Russian switch. Similar to a modern online storefront.">
+  <meta name="description" content="AKSESSUARI ELMIRA — Қандыағаштағы аксессуарлар дүкені. Телефон аксессуарлары, электроника, косметика, балалар тауарлары, сыйлықтар. Бөлшек және көтерме сауда, WhatsApp арқылы тапсырыс.">
+  <meta name="theme-color" content="#171717">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AKSESSUARI ELMIRA — қажеттінің бәрі бір жерде">
+  <meta property="og:description" content="Телефон аксессуарларынан сыйлықтарға дейін. Бөлшек және көтерме сауда. Қандыағаш.">
+  <meta property="og:image" content="assets/logo-avatar.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo-avatar.png">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
+
+  <!-- Жоғарғы жолақ -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <span><span data-icon="truck"></span><span data-i18n="top.1">Тауарлар Қытай фабрикаларынан тікелей</span></span>
+      <span class="hide-sm"><span data-icon="percent"></span><span data-i18n="top.2">Көп көлемге арнайы жеңілдік</span></span>
+      <span><span data-icon="clock"></span><span data-i18n="top.3">Күн сайын 09:00–18:00</span></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__row">
+      <a href="#top" class="brand" aria-label="AKSESSUARI ELMIRA">
+        <img src="assets/logo-mark.svg" alt="" width="42" height="42">
+        <span class="brand__text"><small>AKSESSUARI</small><b>ELMIRA</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Мәзір">
+        <a href="#top" data-i18n="nav.home">Басты бет</a>
+        <a href="#catalog" data-i18n="nav.catalog">Каталог</a>
+        <a href="#wholesale" data-i18n="nav.wholesale">Көтерме сауда</a>
+        <a href="#about" data-i18n="nav.about">Біз туралы</a>
+        <a href="#contacts" data-i18n="nav.contacts">Байланыс</a>
+        <button class="btn btn--wa nav__wa" type="button" data-open-picker><span data-icon="whatsapp"></span><span data-i18n="cta.order">WhatsApp арқылы тапсырыс беру</span></button>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="Іздеу"><span data-icon="search"></span></button>
+        <div class="lang" role="group" aria-label="Тіл / Язык">
+          <button type="button" data-lang="kk" aria-pressed="true">ҚАЗ</button>
+          <button type="button" data-lang="ru" aria-pressed="false">РУС</button>
+        </div>
+        <button class="btn btn--wa btn--sm header__wa" type="button" data-open-picker><span data-icon="whatsapp"></span><span>WhatsApp</span></button>
+        <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Мәзір"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="pill"><span class="dot"></span><span data-i18n="hero.eyebrow">Қандыағаш · Бөлшек және көтерме сауда</span></p>
+          <h1 data-i18n="hero.title">Күнделікті өмірге қажет барлық аксессуар — <mark>бір жерде!</mark></h1>
+          <p class="hero__lead" data-i18n="hero.lead">Телефон аксессуарларынан бастап, сыйлықтар мен үйге қажетті заттарға дейін. Бөлшек және көтерме сауда. Қолжетімді бағалар және көп көлемге арнайы жеңілдіктер!</p>
+          <div class="hero__cta">
+            <a href="#catalog" class="btn btn--dark btn--lg"><span data-i18n="cta.catalog">Каталогты көру</span><span data-icon="arrow"></span></a>
+            <button type="button" class="btn btn--wa btn--lg" data-open-picker><span data-icon="whatsapp"></span><span data-i18n="cta.order">WhatsApp арқылы тапсырыс беру</span></button>
+          </div>
+          <ul class="trust">
+            <li><span data-icon="grid"></span><span><b>18</b> <span data-i18n="trust.1">тауар санаты</span></span></li>
+            <li><span data-icon="whatsapp"></span><span><b>3</b> <span data-i18n="trust.2">WhatsApp менеджер</span></span></li>
+            <li><span data-icon="store"></span><span data-i18n="trust.3">Қандыағашта нақты дүкен</span></li>
+          </ul>
+        </div>
+        <div class="mosaic" id="mosaic" aria-label="Танымал санаттар"></div>
+      </div>
+    </section>
+
+    <!-- Санат «сторис» жолағы -->
+    <section class="stories-wrap" aria-label="Санаттар">
+      <div class="container"><div class="stories" id="stories"></div></div>
+    </section>
+
+    <!-- КАТАЛОГ -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="head-row">
+          <div class="section__head">
+            <p class="kicker" data-i18n="cat.kicker">Каталог</p>
+            <h2 data-i18n="cat.title">Не іздеп жүрсіз? Бәрі осында.</h2>
+            <p class="section__sub" data-i18n="cat.sub">Санатты таңдаңыз — менеджер бағасы мен бар түрлерін суретімен WhatsApp-қа жібереді.</p>
+          </div>
+          <label class="search">
+            <span data-icon="search"></span>
+            <input id="search" type="search" autocomplete="off" placeholder="Санатты іздеу…" data-i18n-ph="cat.search" aria-label="Іздеу">
+          </label>
+        </div>
+        <div class="chips" id="chips" role="tablist"></div>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden><span data-i18n="cat.empty">Мұндай санат табылмады. Менеджерге жазыңыз — тауып береміз!</span> <button type="button" class="btn btn--wa btn--sm" data-open-picker><span data-icon="whatsapp"></span>WhatsApp</button></p>
+        <p class="note" data-i18n="cat.note">Суреттер санатты көрсету үшін берілген. Нақты тауардың суреті мен бағасын менеджер жібереді.</p>
+      </div>
+    </section>
+
+    <!-- ҚАЛАЙ ТАПСЫРЫС БЕРУГЕ БОЛАДЫ -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" data-i18n="how.kicker">Қалай тапсырыс беремін?</p>
+          <h2 data-i18n="how.title">Үш қадам — тауар қолыңызда</h2>
+        </div>
+        <ol class="steps">
+          <li><span class="steps__n">1</span><span data-icon="grid"></span><h3 data-i18n="how.1t">Санатты таңдаңыз</h3><p data-i18n="how.1d">Каталогтан керек тауар санатын тауып, «Бағасын білу» батырмасын басыңыз.</p></li>
+          <li><span class="steps__n">2</span><span data-icon="whatsapp"></span><h3 data-i18n="how.2t">Менеджерге жазыңыз</h3><p data-i18n="how.2d">Хабарлама WhatsApp-та дайын болып ашылады. Менеджер суреті мен бағасын жібереді.</p></li>
+          <li><span class="steps__n">3</span><span data-icon="store"></span><h3 data-i18n="how.3t">Тауарды алыңыз</h3><p data-i18n="how.3d">Дүкенге келіп алыңыз немесе алу тәсілін менеджермен келісіңіз.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- КӨТЕРМЕ -->
+    <section class="section" id="wholesale">
+      <div class="container">
+        <div class="ws">
+          <div class="ws__copy">
+            <p class="kicker kicker--dark" data-i18n="ws.kicker">Бөлшек және көтерме</p>
+            <h2 data-i18n="ws.title">Бөлшек те, көтерме де — өзіңізге тиімді бағада!</h2>
+            <p class="ws__text" data-i18n="ws.sub">Өзіңізге қажетті тауарды бөлшек сатып алыңыз немесе бизнесіңізге көп көлемде тапсырыс беріңіз. Көтерме саудада арнайы жеңілдіктер қарастырылған. Тауарлар Қытай фабрикаларынан тікелей алдыртылады.</p>
+            <div class="plans">
+              <article class="plan">
+                <p class="plan__tag" data-i18n="ws.r.tag">РОЗНИЦА</p>
+                <ul class="ticks">
+                  <li data-i18n="ws.r.1">Жеке сатып алушыларға</li>
+                  <li data-i18n="ws.r.2">Қолжетімді бағалар</li>
+                  <li data-i18n="ws.r.3">WhatsApp арқылы тапсырыс</li>
+                </ul>
+                <button type="button" class="btn btn--line" data-open-picker data-msg="retail"><span data-icon="whatsapp"></span><span data-i18n="ws.r.cta">Тапсырыс беру</span></button>
+              </article>
+              <article class="plan plan--dark">
+                <p class="plan__tag" data-i18n="ws.o.tag">ОПТОМ</p>
+                <ul class="ticks">
+                  <li data-i18n="ws.o.1">Көп көлемде сатып алушыларға</li>
+                  <li data-i18n="ws.o.2">Арнайы көтерме бағалар</li>
+                  <li data-i18n="ws.o.3">Жеке жеңілдіктер</li>
+                  <li data-i18n="ws.o.4">Тұрақты серіктестікке мүмкіндік</li>
+                </ul>
+                <button type="button" class="btn btn--lime" data-open-picker data-msg="wholesale"><span data-icon="whatsapp"></span><span data-i18n="ws.o.cta">Көтерме бағаны білу</span></button>
+              </article>
+            </div>
+          </div>
+          <div class="ws__photo" aria-hidden="true">
+            <img id="wsPhoto" alt="" loading="lazy">
+            <span class="ws__badge"><span data-icon="boxes"></span><span data-i18n="ws.badge">Опт · Розница</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- МЕНЕДЖЕРЛЕР -->
+    <section class="section section--dark" id="order">
+      <div class="container">
+        <div class="section__head section__head--light">
+          <p class="kicker" data-i18n="mgr.kicker">Тапсырыс беру</p>
+          <h2 data-i18n="mgr.title">Ыңғайлы менеджерді таңдап, WhatsApp-қа жазыңыз</h2>
+          <p class="section__sub" data-i18n="mgr.sub">Жылдам жауап беріп, тауардың суреті мен бағасын жібереміз.</p>
+        </div>
+        <div class="managers" id="managers"></div>
+      </div>
+    </section>
+
+    <!-- БІЗ ТУРАЛЫ -->
+    <section class="section section--soft" id="about">
+      <div class="container about">
+        <div>
+          <p class="kicker" data-i18n="ab.kicker">Біз туралы</p>
+          <h2 data-i18n="ab.title">AKSESSUARI ELMIRA — қажеттінің бәрі бір жерде!</h2>
+          <p class="section__sub" data-i18n="ab.text">Біздің дүкенде күнделікті өмірге қажетті түрлі аксессуарлар, электроника, косметика, балалар тауарлары және сыйлықтар бар. Әр клиентке ыңғайлы таңдау мен қолжетімді баға ұсынуға тырысамыз.</p>
+          <a class="btn btn--line about__ig" href="#" data-ig target="_blank" rel="noopener"><span data-icon="instagram"></span><span data-i18n="cta.ig">Instagram-да қарау</span></a>
+        </div>
+        <ul class="perks">
+          <li><span data-icon="grid"></span><b data-i18n="ab.p1">Кең ассортимент</b></li>
+          <li><span data-icon="truck"></span><b data-i18n="ab.p2">Қытай фабрикаларынан тікелей жеткізілетін тауарлар</b></li>
+          <li><span data-icon="boxes"></span><b data-i18n="ab.p3">Бөлшек және көтерме сауда</b></li>
+          <li><span data-icon="percent"></span><b data-i18n="ab.p4">Көлемге қарай арнайы жеңілдіктер</b></li>
+          <li class="perks__wide"><span data-icon="store"></span><b data-i18n="ab.p5">Қандыағаш қаласында орналасқан физикалық дүкен</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- БАЙЛАНЫС -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" data-i18n="ct.kicker">Байланыс</p>
+          <h2 data-i18n="ct.title">Дүкенге келіңіз немесе жазыңыз</h2>
+        </div>
+        <div class="contacts">
+          <div class="map-card">
+            <div class="map-card__art" aria-hidden="true">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#171717" stroke-opacity=".08"/></pattern></defs><rect width="400" height="220" fill="url(#g)"/><path d="M-10 150C80 120 120 170 210 130S340 60 420 90" fill="none" stroke="#fff" stroke-width="14"/><path d="M120-10 160 240" stroke="#fff" stroke-width="10"/></svg>
+              <span class="pin"><span data-icon="pin"></span></span>
+            </div>
+            <div class="map-card__body">
+              <div class="info"><span data-icon="pin"></span><div><small data-i18n="ct.addr">Мекенжай</small><b data-i18n="ct.addrv">Қандыағаш қаласы, Жастық шағын ауданы, 16В</b></div></div>
+              <div class="info"><span data-icon="clock"></span><div><small data-i18n="ct.hours">Жұмыс уақыты</small><b>09:00–18:00</b></div></div>
+              <div class="map-card__btns">
+                <a class="btn btn--dark" href="#" data-2gis target="_blank" rel="noopener"><span data-i18n="cta.2gis">2GIS-те ашу</span><span data-icon="arrow"></span></a>
+                <a class="btn btn--line" href="#" data-ig target="_blank" rel="noopener"><span data-icon="instagram"></span>Instagram</a>
+              </div>
+            </div>
+          </div>
+          <div class="phones" id="phones"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="brand brand--light"><img src="assets/logo-mark.svg" alt="" width="42" height="42"><span class="brand__text"><small>AKSESSUARI</small><b>ELMIRA</b></span></a>
+        <p class="footer__desc" data-i18n="ft.desc">Қандыағаштағы аксессуарлар, электроника, косметика, балалар тауарлары мен сыйлықтар дүкені. Бөлшек және көтерме сауда.</p>
+        <a class="social" href="#" data-ig target="_blank" rel="noopener"><span data-icon="instagram"></span><span>@aksessuar_ilmira_45</span></a>
+      </div>
+      <div><h4 data-i18n="ft.cats">Санаттар</h4><ul class="footer__list" id="footerCats"></ul></div>
+      <div><h4 data-i18n="ft.contacts">Байланыс</h4><ul class="footer__list" id="footerPhones"></ul></div>
+      <div>
+        <h4 data-i18n="ft.visit">Дүкен</h4>
+        <ul class="footer__list">
+          <li data-i18n="ct.addrv">Қандыағаш қаласы, Жастық шағын ауданы, 16В</li>
+          <li><span data-i18n="ct.hours">Жұмыс уақыты</span>: 09:00–18:00</li>
+        </ul>
+        <a class="btn btn--lime btn--sm" href="#" data-2gis target="_blank" rel="noopener"><span data-icon="pin"></span><span data-i18n="cta.2gis">2GIS-те ашу</span></a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> AKSESSUARI ELMIRA · <span data-i18n="ft.photo">Суреттер: Unsplash</span></span>
+      <a href="#top" data-i18n="ft.up">Жоғары ↑</a>
+    </div>
+  </footer>
+
+  <!-- Мобильді төменгі панель -->
+  <nav class="dock" aria-label="Жылдам әрекеттер">
+    <a href="#catalog"><span data-icon="grid"></span><span data-i18n="dock.cat">Каталог</span></a>
+    <button type="button" class="dock__wa" data-open-picker><span data-icon="whatsapp"></span><span data-i18n="dock.order">Тапсырыс</span></button>
+    <a href="#contacts"><span data-icon="pin"></span><span data-i18n="dock.map">Мекенжай</span></a>
+  </nav>
+
+  <!-- Floating WhatsApp -->
+  <button class="fab" type="button" data-open-picker aria-haspopup="dialog" aria-label="WhatsApp"><span data-icon="whatsapp"></span></button>
+
+  <!-- Санат терезесі -->
+  <div class="modal modal--product" id="product" role="dialog" aria-modal="true" aria-labelledby="pTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close aria-label="Жабу"><span data-icon="close"></span></button>
+      <div class="product">
+        <div class="product__img"><img id="pImg" alt=""></div>
+        <div class="product__body">
+          <p class="kicker" id="pGroup"></p>
+          <h3 id="pTitle"></h3>
+          <p id="pDesc" class="product__desc"></p>
+          <p class="product__price"><span data-icon="whatsapp"></span><span data-i18n="p.price">Бағасын менеджерден біліңіз — суретімен жібереді</span></p>
+          <div class="picker" id="pList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Менеджер таңдау терезесі -->
+  <div class="modal" id="picker" role="dialog" aria-modal="true" aria-labelledby="pickerTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close aria-label="Жабу"><span data-icon="close"></span></button>
+      <div class="modal__head">
+        <span class="modal__wa"><span data-icon="whatsapp"></span></span>
+        <div><h3 id="pickerTitle" data-i18n="pk.title">Менеджерді таңдаңыз</h3><p data-i18n="pk.sub">Хабарлама WhatsApp-та дайын болып ашылады</p></div>
+      </div>
+      <p class="modal__context" id="pickerContext" hidden></p>
+      <div class="picker" id="pickerList"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
